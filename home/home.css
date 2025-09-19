@@ -1,0 +1,374 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    width: 100%;
+    height: 70px;
+    background-color: #1D1D1F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+nav{
+    width: 100%;
+    height: 70px;
+    background-color: #1D1D1F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+body{
+    font-family: "Roboto", sans-serif;
+}
+nav a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+nav a:hover {
+    color: #707072;
+}
+.logo img{
+    margin-left: 50px;
+    width: 50px;
+    height: 50px;
+}
+.burgers {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 6px;
+}
+.line {
+  width: 25px;
+  height: 3px;
+  background: #333;
+  transition: 0.3s;
+}
+
+.burgers.active .line1 { transform: rotate(45deg) translate(6.5px, 6.5px); }
+.burgers.active .line2 { opacity: 0; }
+.burgers.active .line3 { transform: rotate(-45deg) translate(6.5px, -6.5px); }
+
+.nav2 {
+  display: none;              
+  flex-direction: column;      
+  background: #1D1D1F;
+  width: 100%;               
+  padding: 10px 0;
+  gap: 10px;               
+}
+
+.nav2.show {
+  display: flex;              
+}
+
+.nav2 a,
+.nav2 button {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  text-align: center;
+  padding: 10px 0;
+  transition: color 0.3s;
+}
+
+.nav2 a:hover {
+  color: #707072;
+}
+
+
+.register-link, .LogOut {
+    display: none;
+}
+.LogOut{
+    padding: 10px 20px;
+    border: 2px solid #ffffff;
+    border-radius: 12px;
+    background-color: transparent;
+    font-size: 15px;
+    font-weight: 500;
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.LogOut:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+.SeeHotels {
+    width: 100%;
+    background-color: #242428;
+    height: 450px;
+}
+.SeeHotels img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.favrooms{
+  width: 100%;
+  /* height: 70vh; */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.guestsfavs{
+  margin-top: 50px;
+}
+.main{
+  margin-top: 50px;
+  width: 60%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+
+.card {
+  width: 300px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  border: 1px solid #e8e8e8;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-top {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  background-color: #f0f0f0;
+}
+
+.card-bodything {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-grow: 1;
+}
+
+.card-body .card-title {
+  font-size: 17px;
+  font-weight: 500;
+  color: #222;
+  margin: 0;
+}
+
+.btn-booked {
+  margin-top: auto;
+  padding: 10px 0;
+  border: 2px solid #333;
+  border-radius: 12px;
+  background-color: transparent;
+  font-size: 15px;
+  font-weight: 500;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-booked:hover {
+  background-color: #333;
+  color: #fff;
+}
+
+.USP-section{
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.boxes{
+  margin-top: 50px;
+  display: flex;
+  justify-content: center;
+}
+
+.cont{
+  width: 20%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+p{
+  width: 80%;
+  text-align: center;
+}
+.btn-more{
+    margin: 20px 10px;
+    padding: 10px 20px;
+    border: 2px solid #000000;
+    border-radius: 12px;
+    background-color: transparent;
+    font-size: 15px;
+    font-weight: 500;
+    color: #000000;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.btn-more:hover {
+    background-color: #333333;
+    color: #fff;
+}
+
+footer{
+    margin-top: 300px;
+    width: 100%;
+    height: 70px;
+    background-color: #1D1D1F;
+    display: flex;
+    align-items: center;
+}
+.foot{
+  margin-left: 30px;
+  color: #ffffff;
+  width: 100%;
+}
+
+
+@media (max-width: 1024px) {
+  .main {
+    width: 90%;
+  }
+
+  .boxes {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+
+  .cont {
+    width: 40%;
+  }
+
+  nav {
+    gap: 10px;
+    flex-wrap: wrap;
+    padding: 10px;
+  }
+  
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    justify-content: space-around;
+    height: auto;
+    padding: 10px 0;
+  }
+  nav {
+    display: none;
+    }
+  .burgers { 
+    display: flex; 
+  }
+  .logo img {
+    margin-left: 0;
+  }
+.burger-menu {
+    display: flex;
+  }
+
+  nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #1D1D1F;
+    position: absolute;
+    top: 70px; 
+    left: 0;
+    padding: 10px 0;
+    z-index: 999;
+  }
+
+  nav.show {
+    display: flex;
+  }
+
+  nav a, nav button {
+    padding: 15px 20px;
+    width: 100%;
+    text-align: center;
+  }
+  nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  nav a, .LogOut {
+    font-size: 14px;
+  }
+
+  .cont {
+    width: 80%;
+  }
+
+  .card {
+    width: 90%;
+  }
+
+  .USP-section h2,
+  .guestsfavs {
+    text-align: center;
+    padding: 0 10px;
+  }
+
+  .boxes {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .card-body .card-title {
+    font-size: 15px;
+  }
+
+  .btn-booked,
+  .btn-more {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+
+  nav a {
+    font-size: 13px;
+  }
+
+  .foot {
+    font-size: 14px;
+    text-align: center;
+    margin: 0 auto;
+  }
+
+  .cont {
+    width: 100%;
+  }
+
+  .boxes {
+    padding: 0 10px;
+  }
+}

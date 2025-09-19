@@ -1,0 +1,275 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    background: #f7f7f7;
+}
+
+header{
+    width: 100%;
+    height: 70px;
+    background-color: #1D1D1F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+nav{
+    width: 100%;
+    height: 70px;
+    background-color: #1D1D1F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+body{
+    font-family: "Roboto", sans-serif;
+}
+nav a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+nav a:hover {
+    color: #707072;
+}
+.logo img{
+    margin-left: 50px;
+    width: 50px;
+    height: 50px;
+}
+.burgers {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 6px;
+}
+.line {
+  width: 25px;
+  height: 3px;
+  background: #333;
+  transition: 0.3s;
+}
+
+.burgers.active .line1 { transform: rotate(45deg) translate(6.5px, 6.5px); }
+.burgers.active .line2 { opacity: 0; }
+.burgers.active .line3 { transform: rotate(-45deg) translate(6.5px, -6.5px); }
+
+.nav2 {
+  display: none;              
+  flex-direction: column;      
+  background: #1D1D1F;
+  width: 100%;               
+  padding: 10px 0;
+  gap: 10px;               
+}
+
+.nav2.show {
+  display: flex;              
+}
+
+.nav2 a,
+.nav2 button {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  text-align: center;
+  padding: 10px 0;
+  transition: color 0.3s;
+}
+
+.nav2 a:hover {
+  color: #707072;
+}
+
+
+.register-link, .LogOut {
+    display: none;
+}
+
+.LogOut{
+    padding: 10px 20px;
+    border: 2px solid #ffffff;
+    border-radius: 12px;
+    background-color: transparent;
+    font-size: 15px;
+    font-weight: 500;
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.LogOut:hover {
+    background-color: #333;
+    color: #fff;
+}
+
+
+.burgers {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 6px;
+}
+.line {
+    width: 25px;
+    height: 3px;
+    background: #333;
+    transition: 0.3s;
+}
+.burgers.active .line1 { transform: rotate(45deg) translate(6px, 6px); }
+.burgers.active .line2 { opacity: 0; }
+.burgers.active .line3 { transform: rotate(-45deg) translate(6px, -6px); }
+
+.nav2 {
+    display: none;
+    flex-direction: column;
+    background: #1D1D1F;
+    width: 100%;
+    height: fit-content;
+    gap: 10px;
+    padding: 10px 0;
+}
+.nav2.show { display: flex; }
+.nav2 a, .nav2 button { color: #fff; text-align: center; padding: 10px 0; }
+
+main {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+main h1 { text-align: center; margin-bottom: 30px; }
+
+#bookingTable {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+#bookingTable th, #bookingTable td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+#bookingTable th { font-weight: bold; text-transform: uppercase; }
+#bookingTable tbody tr:hover { background-color: rgba(0,0,0,0.03); }
+
+.delete {
+    width: 100%;
+    background-color: #ff0000;
+    color: white;
+    padding: 8px;
+    font-weight: 600;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.delete:hover { 
+    background-color: #ff0000aa;
+ }
+footer {
+    width: 100%;
+    background-color: #1D1D1F;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+
+
+.foot { color: #fff; text-align: center; width: 100%; }
+
+@media (max-width: 600px) {
+    #bookingTable, #bookingTable thead, #bookingTable tbody, #bookingTable th, #bookingTable td, #bookingTable tr {
+        display: block;
+        width: 100%;
+    }
+    #bookingTable thead { display: none; }
+    #bookingTable tr {
+        margin-bottom: 15px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        padding: 10px;
+        background: #fff;
+    }
+    #bookingTable td {
+        position: relative;
+        padding-left: 130px;
+        text-align: left;
+        border: none;
+        border-bottom: 1px solid #eee;
+    }
+    #bookingTable td::before {
+        content: attr(data-label);
+        position: absolute;
+        left: 10px;
+        top: 10px;
+        font-weight: bold;
+        color: #333;
+        width: 120px;
+        white-space: nowrap;
+    }
+    #bookingTable td:last-child { padding-left: 10px; }
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    justify-content: space-around;
+    height: auto;
+    padding: 10px 0;
+  }
+  .register-link{
+    display: block !important;
+  }
+  
+  nav {
+    display: none;
+    }
+  .burgers { 
+    display: flex; 
+  }
+  .logo img {
+    margin-left: 0;
+  }
+.burger-menu {
+    display: flex;
+  }
+
+  nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #1D1D1F;
+    position: absolute;
+    top: 70px; 
+    left: 0;
+    padding: 10px 0;
+    z-index: 999;
+  }
+
+  nav.show {
+    display: flex;
+  }
+
+  nav a, nav button {
+    padding: 15px 20px;
+    width: 100%;
+    text-align: center;
+  }
+  nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+}

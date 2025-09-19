@@ -1,0 +1,307 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    width: 100%;
+    height: 70px;
+    background-color: #1D1D1F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+nav{
+    width: 100%;
+    height: 70px;
+    background-color: #1D1D1F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+body{
+    font-family: "Roboto", sans-serif;
+}
+nav a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+nav a:hover {
+    color: #707072;
+}
+.logo img{
+    margin-left: 50px;
+    width: 50px;
+    height: 50px;
+}
+.burgers {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 6px;
+}
+.line {
+  width: 25px;
+  height: 3px;
+  background: #333;
+  transition: 0.3s;
+}
+
+.burgers.active .line1 { transform: rotate(45deg) translate(6.5px, 6.5px); }
+.burgers.active .line2 { opacity: 0; }
+.burgers.active .line3 { transform: rotate(-45deg) translate(6.5px, -6.5px); }
+
+.nav2 {
+  display: none;              
+  flex-direction: column;      
+  background: #1D1D1F;
+  width: 100%;               
+  padding: 10px 0;
+  gap: 10px;               
+}
+
+.nav2.show {
+  display: flex;              
+}
+
+.nav2 a,
+.nav2 button {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  text-align: center;
+  padding: 10px 0;
+  transition: color 0.3s;
+}
+
+.nav2 a:hover {
+  color: #707072;
+}
+
+.LogOut{
+    padding: 10px 20px;
+    border: 2px solid #ffffff;
+    border-radius: 12px;
+    background-color: transparent;
+    font-size: 15px;
+    font-weight: 500;
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.LogOut:hover {
+    background-color: #333;
+    color: #fff;
+}
+.btnElement{
+    margin: 20px 10px;
+    padding: 10px 20px;
+    border: 2px solid #000000;
+    border-radius: 12px;
+    background-color: transparent;
+    font-size: 15px;
+    font-weight: 500;
+    color: #000000;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+.btnElement:hover {
+    background-color: #333333;
+    color: #fff;
+}
+.main{
+    display: flex;
+    height: 80vh;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+.card {
+  width: 300px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  border: 1px solid #e8e8e8;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-top {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  background-color: #f0f0f0;
+}
+
+.card-bodything {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-grow: 1;
+}
+
+.card-body .card-title {
+  font-size: 17px;
+  font-weight: 500;
+  color: #222;
+  margin: 0;
+}
+
+.btn-booked {
+  margin-top: auto;
+  padding: 10px 0;
+  border: 2px solid #333;
+  border-radius: 12px;
+  background-color: transparent;
+  font-size: 15px;
+  font-weight: 500;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-booked:hover {
+  background-color: #333;
+  color: #fff;
+}
+
+
+
+
+
+
+footer{
+    width: 100%;
+    height: 70px;
+    background-color: #1D1D1F;
+    display: flex;
+    align-items: center;
+}
+.foot{
+  margin-left: 30px;
+  color: #ffffff;
+  width: 100%;
+}
+
+
+
+
+
+@media (max-width: 900px) {
+  header {
+    flex-direction: column;
+    justify-content: space-around;
+    height: auto;
+    padding: 10px 0;
+  }
+  nav {
+    display: none;
+    }
+  .burgers { 
+    display: flex; 
+  }
+  .logo img {
+    margin-left: 0;
+  }
+.burger-menu {
+    display: flex;
+  }
+
+  nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #1D1D1F;
+    position: absolute;
+    top: 70px; 
+    left: 0;
+    padding: 10px 0;
+    z-index: 999;
+  }
+
+  nav.show {
+    display: flex;
+  }
+
+  nav a, nav button {
+    padding: 15px 20px;
+    width: 100%;
+    text-align: center;
+  }
+  nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+
+  nav a, .LogOut {
+    font-size: 14px;
+    padding: 8px 10px;
+  }
+
+  .LogOut {
+    padding: 8px 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .main {
+    height: auto;
+    justify-content: center;
+    gap: 15px;
+    padding: 10px;
+  }
+
+  .card {
+    width: 90vw; 
+    max-width: 350px;
+  }
+
+  .btnElement {
+    padding: 8px 15px;
+    font-size: 14px;
+  }
+
+  .Cities {
+    overflow-x: auto;
+    white-space: nowrap;
+    padding: 10px 15px;
+  }
+
+  .btnElement {
+    display: inline-block;
+    margin: 0 8px 10px 0;
+  }
+}
+
+@media (max-width: 400px) {
+  nav a, .LogOut {
+    font-size: 12px;
+    padding: 6px 8px;
+  }
+
+  .card {
+    width: 100vw;
+    border-radius: 0;
+    box-shadow: none;
+    border: none;
+  }
+}

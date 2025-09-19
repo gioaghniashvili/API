@@ -1,0 +1,481 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+header{
+    width: 100%;
+    height: 70px;
+    background-color: #1D1D1F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+nav{
+    width: 100%;
+    height: 70px;
+    background-color: #1D1D1F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a{
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+nav a:hover {
+    color: #707072;
+}
+.logo img{
+    margin-left: 50px;
+    width: 50px;
+    height: 50px;
+}
+.burgers {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 6px;
+}
+.line {
+  width: 25px;
+  height: 3px;
+  background: #333;
+  transition: 0.3s;
+}
+
+.burgers.active .line1 { transform: rotate(45deg) translate(6.5px, 6.5px); }
+.burgers.active .line2 { opacity: 0; }
+.burgers.active .line3 { transform: rotate(-45deg) translate(6.5px, -6.5px); }
+
+.nav2 {
+  display: none;              
+  flex-direction: column;      
+  background: #1D1D1F;
+  width: 100%;               
+  padding: 10px 0;
+  gap: 10px;               
+}
+
+.nav2.show {
+  display: flex;              
+}
+
+.nav2 a,
+.nav2 button {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 16px;
+  text-align: center;
+  padding: 10px 0;
+  transition: color 0.3s;
+}
+
+.nav2 a:hover {
+  color: #707072;
+}
+
+
+.LogOut {
+  padding: 8px 16px;
+  border: 2px solid #ffffff;
+  border-radius: 12px;
+  background-color: transparent;
+  font-size: 15px;
+  font-weight: 500;
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.LogOut:hover {
+  background-color: #333;
+}
+
+main{
+    display: flex;
+    height: 140vh;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+}
+
+
+.main-container {
+  max-width: 1200px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+.content-wrapper {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 40px;
+  align-items: flex-start;
+}
+
+.carousel-container {
+  height: 500px;
+  width: 50%;
+  min-width: 0;
+}
+
+.carousel-inner {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.carousel-inner img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.reservation-box {
+  flex: 1;
+  min-width: 300px;
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 90px;
+}
+
+.reservation-box h3 {
+  margin-bottom: 20px;
+  font-weight: 700;
+  font-size: 24px;
+  color: #1d1d1f;
+}
+
+.reservation-box label {
+  display: block;
+  margin: 15px 0 8px;
+  font-weight: 500;
+}
+
+.reservation-box input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.btn-booked {
+  width: 100%;
+  background-color: #1d1d1f;
+  color: white;
+  padding: 12px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-booked:hover {
+  background-color: #444;
+}
+
+.bottom-section {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+.details {
+  flex: 1;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.overview {
+  flex: 1;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.overview h2 {
+  margin-bottom: 25px;
+  font-weight: 700;
+  font-size: 24px;
+  color: #1d1d1f;
+}
+
+.overview section {
+  margin-bottom: 25px;
+}
+
+.overview h4 {
+  font-weight: 600;
+  margin-bottom: 8px;
+  font-size: 18px;
+}
+
+.overview p {
+  font-size: 14px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.other-rooms {
+  margin-bottom: 40px;
+}
+
+.other-rooms h3 {
+  margin-bottom: 20px;
+  font-weight: 700;
+  font-size: 22px;
+  color: #1d1d1f;
+}
+
+.other-room-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+.other-room-list .card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.other-room-list .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.other-room-list .card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.other-room-list .card-body {
+  padding: 15px;
+}
+
+.other-room-list .card-body h5 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #1d1d1f;
+}
+
+.other-room-list .card-body p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.room-details-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 16px;
+}
+
+.room-details-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.room-details-table tr:last-child td {
+  border-bottom: none;
+}
+
+.room-details-table td:first-child {
+  font-weight: 600;
+  width: 40%;
+  color: #555;
+}
+
+.description {
+  margin-top: 20px;
+  color: #666;
+}
+
+.card {
+  width: 350px;
+  background-color: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  border: 1px solid #e8e8e8;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.1);
+}
+
+.card-img-top {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  background-color: #f0f0f0;
+}
+
+.card-bodything {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-grow: 1;
+}
+
+.card-body .card-title {
+  font-size: 17px;
+  font-weight: 500;
+  color: #222;
+  margin: 0;
+}
+
+.btn-booked {
+  margin-top: auto;
+  padding: 10px 0;
+  border: 2px solid #333;
+  border-radius: 12px;
+  background-color: transparent;
+  font-size: 15px;
+  font-weight: 500;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-booked:hover {
+  background-color: #333;
+  color: #fff;
+}
+
+
+footer{
+  margin-top: 300px;
+    width: 100%;
+    height: 70px;
+    background-color: #1D1D1F;
+    display: flex;
+    align-items: center;
+}
+.foot{
+  margin-left: 30px;
+  color: #ffffff;
+  width: 100%;
+}
+
+
+
+
+
+@media (max-width: 1024px) {
+  .content-wrapper {
+    flex-direction: column;
+  }
+  
+  .carousel-container,
+  .reservation-box {
+    width: 100%;
+  }
+  
+  .reservation-box {
+    position: static;
+  }
+}
+
+@media (max-width: 768px) {
+  header {
+    flex-direction: column;
+    justify-content: space-around;
+    height: auto;
+    padding: 10px 0;
+  }
+  nav {
+    display: none;
+    }
+  .burgers { 
+    display: flex; 
+  }
+  .logo img {
+    margin-left: 0;
+  }
+.burger-menu {
+    display: flex;
+  }
+
+  nav {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background-color: #1D1D1F;
+    position: absolute;
+    top: 70px; 
+    left: 0;
+    padding: 10px 0;
+    z-index: 999;
+  }
+
+  nav.show {
+    display: flex;
+  }
+
+  nav a, nav button {
+    padding: 15px 20px;
+    width: 100%;
+    text-align: center;
+  }
+  nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+
+  
+  .bottom-section {
+    flex-direction: column;
+  }
+  
+  .carousel-inner img {
+    height: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .other-room-list {
+    grid-template-columns: 1fr;
+  }
+  
+  .reservation-box {
+    padding: 15px;
+  }
+}

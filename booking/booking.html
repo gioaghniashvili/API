@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booked Rooms</title>
+  <link rel="stylesheet" href="booking.css">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <a href="../home/home.html">
+                <img src="https://fsx1.itstep.org/api/v1/files/KI8ivg78U08nXDGDQ-O_18P1-0F49u4b" alt="Logo">
+            </a>
+        </div>
+        <nav>
+            <a href="../home/home.html">Home</a>
+            <a href="../rooms/rooms.html">Rooms</a>
+            <a href="../hotels/hotels.html">Hotels</a>
+            <a href="../booking/booking.html">Booked Rooms</a>
+            <a href="../login/login.html">Log In</a>
+            <a class="register-link" href="../register/register.html">Register</a>
+            <button class="LogOut">Log Out</button>
+        </nav>
+        <div class="burgers">
+            <div class="line line1"></div>
+            <div class="line line2"></div>
+            <div class="line line3"></div>
+        </div>
+        <div class="nav2">
+            <a href="../home/home.html">Home</a>
+            <a href="../rooms/rooms.html">Rooms</a>
+            <a href="../hotels/hotels.html">Hotels</a>
+            <a href="../booking/booking.html">Booked Rooms</a>
+            <a href="../login/login.html">Log In</a>
+            <a class="register-link" href="../register/register.html">Register</a>
+            <button class="Log-OUT">Log Out</button>
+        </div>
+    </header>
+    
+    <main>
+        <h1>My Bookings</h1>
+        <table id="bookingTable">
+            <thead>
+              <tr>
+                <th>Room</th>
+                <th>Customer</th>
+                <th>Check in</th>
+                <th>Check out</th>
+                <th>Total Price</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+            <tbody id="bookingBody">
+
+            </tbody>
+        </table>
+    </main>
+    
+    <footer>
+        <p class="foot">&copy; 2023 Hotel Booking. All rights reserved.</p>
+    </footer>
+    
+    <script src="./booking.js"></script>
+</body>
+</html>
